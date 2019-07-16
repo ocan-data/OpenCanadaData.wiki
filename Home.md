@@ -3,3 +3,5 @@ There is a global movement for publishing data that impact people's lives whethe
 Canada is part of this movement and publishes open data on the **Canada Open Data** website. **OcanData** contains tools that make it easier to work with this data - primarily through **Python** and **Jupyter** notebooks.
 
 Open data is based on the idea that data should be free to use. https://en.wikipedia.org/wiki/Open_data. OcanData takes this a step further - to make data easy to use.
+
+[Canada Open Data](https://open.canada.ca/en/open-data)
